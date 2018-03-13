@@ -2,7 +2,7 @@ Welcome to the general survival guide!
 This will teach you the ropes of the game so you may survive your first night on the server.
 
 # Disabled Features
-We've disabled unrealistic features, such as punching wood.
+We've disabled certain "unrealistic" features, or features that just don't make sense, such as punching wood.
 
 Each tool has a purpose, as detailed in the photo below:
 ****
