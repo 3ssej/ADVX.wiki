@@ -63,3 +63,16 @@ You can also use this to make torches with the following recipe:
 ![A stick and a fire striker](https://proxy.spigotmc.org/7c33145a616d34be691f8135d5b0e6f01444beed?url=https%3A%2F%2Fdocs.google.com%2Fuc%3Fid%3D0B8D0KMKK7musajdTSktyWkcwamc)
 
 # Making a furnace
+Sometimes, a Fire striker can't cook or smelt something. To cook and smelt everything, you need a furnace.
+
+A furnace requires clay. Clay can be either dug up or made with the following recipe:
+
+![](https://proxy.spigotmc.org/e00e833f1ff9ba1f95368d9e45b7e0e46da40919?url=https%3A%2F%2Fdocs.google.com%2Fuc%3Fid%3D16dGGRI7DI3SuUHD3VvxWsd_KWXafzyIf)
+
+You can then cook the clay to make bricks using the Fire striker.
+
+Now, you can craft a furnace with the following recipe:
+
+![](https://proxy.spigotmc.org/7f37252d0d0f401a3e38530f88f924a306202717?url=https%3A%2F%2Fdocs.google.com%2Fuc%3Fid%3D0B8D0KMKK7musVkdXMHZkLWRTTTQ)
+
+Congratulations! You've finished the General Guide to Survival! Now, feel free to look around the wiki for more information about the server.
