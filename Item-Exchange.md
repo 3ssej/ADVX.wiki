@@ -1,3 +1,4 @@
+Item Exchange is the plugin that we use to allow players to safely trade items with each other using Citadel-protected chest-shops.
 
 ## Using a shop as a customer
  
