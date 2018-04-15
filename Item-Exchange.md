@@ -70,7 +70,7 @@ An existing exchange rule can be edited using the **/ieset** (or **/ies**) comma
  
 The amount of an item specified in an exchange rule can also be increased or decreased by shift left clicking or shift right clicking on the exchange rule respectively.
  
-##Bulk exchange rules
+## Bulk exchange rules
  
 It is possible to merge multiple exchange rules into one item by putting them in a crafting grid together. This will create a bulk exchange rule. Bulk exchange rules can have more exchange rules merged into them, including other bulk exchange rules. This means any number of exchanges can be stored in a single item, which in turn allows a shop to hold any number of exchanges while only using one inventory slot.
  
