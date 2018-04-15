@@ -1,11 +1,11 @@
 
-##Using a shop as a customer
+## Using a shop as a customer
  
 To see the input and output of the first exchange a chest or dispenser offers, just left click it. If the shop offers more exchanges (it will say so), you can click it with an empty hand to cycle through them. To complete a trade, cycle to the exchange you want, then left click the shop with the input item in hand
  
 ![Image showing the message a shop displays when you left click it.](http://i.imgur.com/gP4Rjfa.png)
  
-##Creating a shop
+## Creating a shop
  
 An Item Exchange shop is any chest or dispenser with exchange rules inside. Exchange rules consist of stone buttons that Item Exchange has attached extra information to. Anyone can use Item Exchange to generate these buttons, to make their own shop with.
  
@@ -26,7 +26,7 @@ For the second and third options, you need to make sure you have both an input a
  
 Remember to reinforce your shop!
  
-##Editing an exchange rule
+## Editing an exchange rule
  
 An existing exchange rule can be edited using the **/ieset** (or **/ies**) command. This is the only way to access some advanced features. Using this command will edit the exchange rule held in hand.
  
@@ -81,7 +81,7 @@ As an example of that, a chest containing only an input rule for 1 stone, and a 
  
 When a bulk exchange rule is dropped onto the ground, it splits into its component exchange rules.
  
-##Redstone support
+## Redstone support
 If there is a button attached to the block behind the chest, it will emit a redstone signal on a successful transaction. This currently only works for chests.
 ![Image showing a button on a block behind a chest.](http://imgur.com/OQaoaVu.png)
 ![Another image showing a button on a block behind a chest.](http://imgur.com/nGnu83v.png)
